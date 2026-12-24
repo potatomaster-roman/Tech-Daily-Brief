@@ -1,0 +1,134 @@
+{
+ "anthropic-compute-citi": {
+  "date": "2026-12-25",
+  "who": "Anthropic"
+ },
+ "copilot-seats-q3": {
+  "date": "2026-12-25",
+  "who": "微软 Copilot"
+ },
+ "gpt-ada-riscv": {
+  "date": "2026-12-25",
+  "who": "OpenAI GPT-Ada"
+ },
+ "openai-safety-case": {
+  "date": "2026-12-25",
+  "who": "OpenAI"
+ },
+ "databricks-arr-8b": {
+  "date": "2026-12-25",
+  "who": "Databricks"
+ },
+ "modal-rubin-lease": {
+  "date": "2026-12-25",
+  "who": "Digi Power X 与 Modal"
+ },
+ "b300-auction": {
+  "date": "2026-12-25",
+  "who": "B300算力拍卖"
+ },
+ "nebius-power": {
+  "date": "2026-12-25",
+  "who": "Nebius"
+ },
+ "texas-grid-cost": {
+  "date": "2026-12-25",
+  "who": "德州电网"
+ },
+ "asic-share-mizuho": {
+  "date": "2026-12-25",
+  "who": "定制ASIC"
+ },
+ "broadcom-commitments": {
+  "date": "2026-12-25",
+  "who": "博通"
+ },
+ "nvda-class-actions": {
+  "date": "2026-12-25",
+  "who": "英伟达"
+ },
+ "gigadevice-insider": {
+  "date": "2026-12-25",
+  "who": "兆易创新 603986"
+ },
+ "samsung-2027-target": {
+  "date": "2026-12-25",
+  "who": "三星电子"
+ },
+ "server-oem-commitments": {
+  "date": "2026-12-25",
+  "who": "戴尔、超微、慧与"
+ },
+ "huahong-75yi": {
+  "date": "2026-12-25",
+  "who": "华虹宏力"
+ },
+ "alod-order": {
+  "date": "2026-12-25",
+  "who": "奥来德 688378"
+ },
+ "kematek-ma": {
+  "date": "2026-12-25",
+  "who": "珂玛科技 301611"
+ },
+ "star-semi-etf-holdings": {
+  "date": "2026-12-25",
+  "who": "科创半导体ETF"
+ },
+ "injoinic-acq": {
+  "date": "2026-12-25",
+  "who": "英集芯 688209"
+ },
+ "pcb-material-cost": {
+  "date": "2026-12-25",
+  "who": "PCB上游"
+ },
+ "huilv-optics-phase3": {
+  "date": "2026-12-25",
+  "who": "汇绿生态 001267"
+ },
+ "cmcc-supernode-2": {
+  "date": "2026-12-25",
+  "who": "中国移动超节点集采"
+ },
+ "wuxi-950dt": {
+  "date": "2026-12-25",
+  "who": "昇腾950DT"
+ },
+ "cn-compute-2592eflops": {
+  "date": "2026-12-25",
+  "who": "全国智能算力"
+ },
+ "rigol-spq": {
+  "date": "2026-12-25",
+  "who": "普源精电 688337"
+ },
+ "humanoid-rally-1224": {
+  "date": "2026-12-25",
+  "who": "人形机器人"
+ },
+ "smartphone-oct-mix": {
+  "date": "2026-12-25",
+  "who": "智能手机"
+ },
+ "tesla-cybercab-416": {
+  "date": "2026-12-25",
+  "who": "特斯拉"
+ },
+ "ivanti-outage": {
+  "date": "2026-12-25",
+  "who": "网络安全"
+ },
+ "commerce-com-lbo": {
+  "date": "2026-12-25",
+  "who": "Commerce.com"
+ },
+ "us-cn-truce-0710": {
+  "date": "2026-12-25",
+  "who": "中美经贸"
+ },
+ "core-pce-nov": {
+  "date": "2026-12-25",
+  "who": "美国通胀"
+ }
+}
