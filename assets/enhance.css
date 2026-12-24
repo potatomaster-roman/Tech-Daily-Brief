@@ -141,3 +141,81 @@ header.hero{ margin-bottom:30px; }
 
 /* ---------- 5. 锚点跳转时不被吸顶页头遮挡 ---------- */
 section.block[id]{ scroll-margin-top:var(--toc-offset,96px); }
+
+/* ---------- 6. 晨会文字版：悬浮按钮 + 弹窗（页面含 #group-text 时由 JS 生成） ---------- */
+.gt-fab{
+  position:fixed;
+  right:16px;
+  bottom:calc(20px + env(safe-area-inset-bottom, 0px));
+  z-index:210;
+  border:0;
+  border-radius:999px;
+  padding:11px 17px;
+  background:var(--primary,#1F3864);
+  color:#fff;
+  font-size:13.5px;
+  font-weight:700;
+  line-height:1.4;
+  font-family:inherit;
+  box-shadow:0 4px 14px rgba(0,0,0,.28);
+  cursor:pointer;
+}
+.gt-fab:hover{ background:var(--primary-light,#2E5090); }
+.gt-mask{
+  position:fixed;
+  inset:0;
+  z-index:300;
+  display:none;
+  align-items:flex-end;
+  justify-content:center;
+  background:rgba(0,0,0,.45);
+}
+.gt-mask.open{ display:flex; }
+.gt-panel{
+  display:flex;
+  flex-direction:column;
+  width:100%;
+  max-width:680px;
+  max-height:86vh;
+  background:#fff;
+  border-radius:14px 14px 0 0;
+  overflow:hidden;
+}
+.gt-head{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:12px 16px;
+  border-bottom:1px solid var(--border,#E3E7EE);
+}
+.gt-title{ flex:1; font-size:15px; font-weight:700; color:var(--primary,#1F3864); }
+.gt-copy,.gt-close{
+  border-radius:6px;
+  padding:8px 14px;
+  font-family:inherit;
+  font-size:13.5px;
+  line-height:1.4;
+  cursor:pointer;
+}
+.gt-copy{ border:1px solid var(--primary,#1F3864); background:var(--primary,#1F3864); color:#fff; font-weight:700; }
+.gt-close{ border:1px solid var(--border,#E3E7EE); background:#fff; color:var(--text,#222); }
+.gt-body{
+  flex:1;
+  overflow-y:auto;
+  -webkit-overflow-scrolling:touch;
+  padding:16px 16px calc(20px + env(safe-area-inset-bottom, 0px));
+  white-space:pre-wrap;
+  overflow-wrap:anywhere;
+  font-size:14.5px;
+  line-height:1.75;
+  color:var(--text,#222);
+  -webkit-user-select:text;
+  user-select:text;
+}
+.gt-fab:focus-visible,.gt-copy:focus-visible,.gt-close:focus-visible{ outline:3px solid #8FB0E8; outline-offset:2px; }
+@media (min-width:760px){
+  .gt-mask{ align-items:center; }
+  .gt-panel{ border-radius:12px; max-height:80vh; }
+  .gt-fab{ right:28px; bottom:28px; }
+}
+@media print{ .gt-fab,.gt-mask{ display:none !important; } }

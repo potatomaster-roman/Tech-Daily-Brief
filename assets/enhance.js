@@ -160,3 +160,98 @@
     setActive(entries[0].id);
   });
 })();
+
+/* ============================================================
+   晨会文字版：悬浮按钮 + 弹窗 + 一键复制
+   页面里有 <pre id="group-text" hidden>纯文本</pre> 时才生成按钮；
+   没有该元素的页面（首页、旧归档、A股早报）不受影响。
+   ============================================================ */
+(function(){
+  function init(){
+    var src = document.getElementById('group-text');
+    if(!src) return;
+    var text = src.textContent.trim();
+    if(!text) return;
+
+    function el(tag, cls, label){
+      var n = document.createElement(tag);
+      n.className = cls;
+      if(label){ n.textContent = label; }
+      if(tag === 'button'){ n.type = 'button'; }
+      return n;
+    }
+
+    var fab = el('button', 'gt-fab', '晨会文字版');
+    var mask = el('div', 'gt-mask');
+    var panel = el('div', 'gt-panel');
+    panel.setAttribute('role', 'dialog');
+    panel.setAttribute('aria-modal', 'true');
+    panel.setAttribute('aria-label', '晨会文字版');
+    var head = el('div', 'gt-head');
+    var copy = el('button', 'gt-copy', '一键复制');
+    var close = el('button', 'gt-close', '关闭');
+    var body = el('div', 'gt-body');
+    body.textContent = text;
+    head.appendChild(el('div', 'gt-title', '晨会文字版'));
+    head.appendChild(copy);
+    head.appendChild(close);
+    panel.appendChild(head);
+    panel.appendChild(body);
+    mask.appendChild(panel);
+    document.body.appendChild(fab);
+    document.body.appendChild(mask);
+
+    var timer = null;
+    function flash(msg){
+      copy.textContent = msg;
+      clearTimeout(timer);
+      timer = setTimeout(function(){ copy.textContent = '一键复制'; }, 2000);
+    }
+    function selectBody(){
+      var r = document.createRange();
+      r.selectNodeContents(body);
+      var s = window.getSelection();
+      s.removeAllRanges();
+      s.addRange(r);
+    }
+    // 微信内置浏览器等不支持 Clipboard API 时的后备方案
+    function legacyCopy(){
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0;font-size:16px;';
+      panel.appendChild(ta);
+      ta.select();
+      ta.setSelectionRange(0, text.length);
+      var ok = false;
+      try{ ok = document.execCommand('copy'); }catch(e){}
+      panel.removeChild(ta);
+      if(ok){ flash('已复制'); }
+      else{ selectBody(); flash('已全选，请手动复制'); }
+    }
+    copy.addEventListener('click', function(){
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ flash('已复制'); }, legacyCopy);
+      } else { legacyCopy(); }
+    });
+
+    function open(){
+      mask.classList.add('open');
+      document.documentElement.style.overflow = 'hidden';
+      copy.focus();
+    }
+    function hide(){
+      mask.classList.remove('open');
+      document.documentElement.style.overflow = '';
+      fab.focus();
+    }
+    fab.addEventListener('click', open);
+    close.addEventListener('click', hide);
+    mask.addEventListener('click', function(ev){ if(ev.target === mask){ hide(); } });
+    document.addEventListener('keydown', function(ev){
+      if(ev.key === 'Escape' && mask.classList.contains('open')){ hide(); }
+    });
+  }
+  if(document.readyState !== 'loading'){ init(); }
+  else{ document.addEventListener('DOMContentLoaded', init); }
+})();
