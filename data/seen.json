@@ -138,5 +138,85 @@
  "core-pce-nov": {
   "date": "2026-12-25",
   "who": "美国通胀"
+ },
+ "xai-grok-36t-training": {
+  "date": "2026-12-26",
+  "who": "马斯克 / Grok"
+ },
+ "jfrog-malicious-skills": {
+  "date": "2026-12-26",
+  "who": "AI智能体安全"
+ },
+ "sb-energy-ipo-hold": {
+  "date": "2026-12-26",
+  "who": "软银 / SB Energy"
+ },
+ "pjm-2029-shortfall": {
+  "date": "2026-12-26",
+  "who": "PJM容量拍卖"
+ },
+ "cxmt-first-buyback": {
+  "date": "2026-12-26",
+  "who": "长鑫科技 688825"
+ },
+ "samsung-2027-hbm-plan": {
+  "date": "2026-12-26",
+  "who": "三星电子"
+ },
+ "longsys-edge-ai-memory": {
+  "date": "2026-12-26",
+  "who": "江波龙 301308"
+ },
+ "eswin-wuhan-60yi": {
+  "date": "2026-12-26",
+  "who": "西安奕材 688783"
+ },
+ "jingyi-1155m-project": {
+  "date": "2026-12-26",
+  "who": "京仪装备 688652"
+ },
+ "jcet-plant-fire": {
+  "date": "2026-12-26",
+  "who": "长电科技 600584"
+ },
+ "sirui-mems-printhead": {
+  "date": "2026-12-26",
+  "who": "赛微电子 300456"
+ },
+ "enflame-idle-funds": {
+  "date": "2026-12-26",
+  "who": "燧原科技"
+ },
+ "xingyun-vk-313m": {
+  "date": "2026-12-26",
+  "who": "行云科技 300209"
+ },
+ "luoman-servers-303m": {
+  "date": "2026-12-26",
+  "who": "罗曼股份 605289"
+ },
+ "guide-infrared-709m": {
+  "date": "2026-12-26",
+  "who": "高德红外 002414"
+ },
+ "topsec-no-pqc-revenue": {
+  "date": "2026-12-26",
+  "who": "天融信 002212"
+ },
+ "mofcom-1225-countermeasure": {
+  "date": "2026-12-26",
+  "who": "商务部"
+ },
+ "csrc-four-dept-1225": {
+  "date": "2026-12-26",
+  "who": "证监会、央行、国资委、金融监管总局"
+ },
+ "japan-fy27-budget": {
+  "date": "2026-12-26",
+  "who": "日本2027财年预算"
+ },
+ "gs-ai-inflation-pce": {
+  "date": "2026-12-26",
+  "who": "高盛"
  }
 }
