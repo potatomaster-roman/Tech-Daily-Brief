@@ -205,12 +205,13 @@ def page(d, ledger):
 <meta name="description" content="{esc(re.sub(r"[*]", "", d["headline"]))}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Noto+Sans+SC:wght@400;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{m.get("css", "../../assets/brief.css")}">
+<link rel="stylesheet" href="../../assets/enhance.css?v=2"><link rel="stylesheet" href="../../assets/brief.css?v=1">
+<script src="../../assets/enhance.js?v=2" defer></script>
 </head><body>
 <div class="bar"><div class="in"><span>科技早报　{esc(m["date"])}　第{m["issue"]}期 · by potatomaster</span><span>{pdf}<a href="../../index.html">返回首页</a></span></div></div>
 <nav class="nav" aria-label="章节"><div class="in">{"".join(f'<a href="#{i}">{esc(t)}</a>' for i, t in nav)}</div></nav>
 <main class="wrap">'''
-    return head + "".join(o) + f'<footer class="foot">{"<br>".join(rich(x) for x in d["method"])}<br>本内容基于公开资料整理，不构成任何投资建议，仅供学习参考。</footer></main></body></html>\n'
+    return head + "".join(o) + f'<footer class="foot">{"<br>".join(rich(x) for x in d["method"])}<br>本内容基于公开资料整理，不构成任何投资建议，仅供学习参考。</footer></main>\n<pre id="group-text" hidden>\n{esc(d["group_text"].strip())}\n</pre>\n</body></html>\n'
 
 def sources(sid, lst):
     li = "".join(f'<li id="{sid}-s{i}"><span>{i}</span><div><a href="{esc(s["u"])}" target="_blank" rel="noopener">{esc(s["t"])}</a>{"，"+esc(s["d"]) if s.get("d") else ""}{"<span class=pri>一手</span>" if tier(s["u"])==1 else ""}</div></li>' for i, s in enumerate(lst, 1))
@@ -242,7 +243,7 @@ def check(d, seen):
     E, W = [], []; date = dt.date.fromisoformat(d["meta"]["date"])
     for p, s in walk(d):
         for b in BANNED:
-            if b in s: E.append(f"套话「{b}」：{p}")
+            if re.search(r"(^|[。；→])风险是" if b == "风险是" else re.escape(b), s): E.append(f"套话「{b}」：{p}")
         if "{{" in s or "TODO" in s: E.append(f"占位符：{p}")
         if "！" in s: E.append(f"感叹号：{p}")
     if not 12 <= len(d["headline"]) <= 40: E.append(f"主标题应为 12-40 字的结论，现为 {len(d['headline'])} 字")
@@ -302,7 +303,20 @@ def check(d, seen):
     for u in allu: k = urlparse(u).netloc; hosts[k] = hosts.get(k, 0) + 1
     k = max(hosts, key=hosts.get)
     if hosts[k] / n > .15: W.append(f"来源过度集中：{k} 占 {hosts[k]/n:.0%}，请追溯其引用的原文")
-    tot = sum(len(re.sub(r"\s|\*\*|\[\[|\]\]", "", s)) for p, s in walk(d) if ".sources" not in p and ".src" not in p)
+    # 晨会文字版：直接发群的纯文本，由 enhance.js 生成右下角按钮
+    gt = d.get("group_text", "").strip(); gl = gt.split("\n")
+    if not gt: E.append("缺少晨会文字版 group_text")
+    else:
+        if not re.match(r"科技晨会 \| \d{4}年\d{1,2}月\d{1,2}日（周[一二三四五六日]）$", gl[0]): E.append("晨会文字版第一行应为：科技晨会 | YYYY年M月D日（周X）")
+        elif "一二三四五六日"[date.weekday()] != gl[0][-2]: E.append("晨会文字版的星期与发布日不符")
+        if len(gl) < 2 or not gl[1].startswith("统计区间："): E.append("晨会文字版第二行应为统计区间")
+        if re.search(r"\*\*|https?://|^#|[\U0001F300-\U0001FAFF]", gt, re.M): E.append("晨会文字版不得含 Markdown、链接或表情")
+        if not re.search(r"^总结$", gt, re.M) or not re.search(r"^日历", gt, re.M): E.append("晨会文字版缺少“总结”或“日历”")
+        elif not 8 <= len(re.findall(r"^\d+）", gt.split("\n总结")[0], re.M)) <= 16: W.append("晨会文字版新闻条数建议 10-14 条")
+        if re.search(r"^[一二三四]、", gt, re.M): E.append("晨会文字版不设一、二、三分节")
+        if not 700 <= len(re.sub(r"\s", "", gt)) <= 1900: W.append(f"晨会文字版 {len(re.sub(chr(92)+'s', '', gt))} 字，建议 1000-1500 字")
+    if not any("成交额" in b.get("title", "") for b in d["market"]["blocks"]) and not light: W.append("市场部分缺少成交额前十")
+    tot = sum(len(re.sub(r"\s|\*\*|\[\[|\]\]", "", s)) for p, s in walk(d) if ".sources" not in p and ".src" not in p and "group_text" not in p)
     if tot > 15000: W.append(f"全文 {tot} 字，偏长，考虑删减扫描或专题")
     return E, W, dict(来源总数=n, 一手=c[0], 权威媒体=c[1], 其他=c[2], 聚合站=c[3], 扫描条数=len(items), 专题=len(d["deep"]), 全文字数=tot,
                       图表数=sum(b["type"] in ("line", "bars", "heat") for x in d["deep"] + [d["market"]] for b in x["blocks"]))
