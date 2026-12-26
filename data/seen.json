@@ -218,5 +218,57 @@
  "gs-ai-inflation-pce": {
   "date": "2026-12-26",
   "who": "高盛"
+ },
+ "samsung-skh-lta-7yr": {
+  "date": "2026-12-27",
+  "who": "三星电子 / SK海力士"
+ },
+ "skh-ai-fund-13-4t": {
+  "date": "2026-12-27",
+  "who": "SK海力士 000660"
+ },
+ "korea-china-fab-license-1231": {
+  "date": "2026-12-27",
+  "who": "三星电子 / SK海力士 在华工厂"
+ },
+ "ny-datacenter-law-1224": {
+  "date": "2026-12-27",
+  "who": "纽约州"
+ },
+ "idc-china-ai-cloud-1h26": {
+  "date": "2026-12-27",
+  "who": "IDC / 中国AI云"
+ },
+ "openai-chatgpt-sound-gen": {
+  "date": "2026-12-27",
+  "who": "OpenAI"
+ },
+ "inclusionai-ling-3-3-flash": {
+  "date": "2026-12-27",
+  "who": "蚂蚁 InclusionAI"
+ },
+ "miit-2027-work-conference": {
+  "date": "2026-12-27",
+  "who": "工业和信息化部"
+ },
+ "xingyao-photonics-8in-sipho": {
+  "date": "2026-12-27",
+  "who": "星钥光子（长光华芯 688048 子公司）"
+ },
+ "vimicro-star-ipo-accepted": {
+  "date": "2026-12-27",
+  "who": "中星微技术"
+ },
+ "export-bill-sign-deadline": {
+  "date": "2026-12-27",
+  "who": "美国出口管制法案"
+ },
+ "nyt-us-ai-lead-estimate": {
+  "date": "2026-12-27",
+  "who": "美国对华AI领先估计"
+ },
+ "tw-bank-credit-stock-income": {
+  "date": "2026-12-27",
+  "who": "台湾银行公会"
  }
 }
