@@ -270,5 +270,69 @@
  "tw-bank-credit-stock-income": {
   "date": "2026-12-27",
   "who": "台湾银行公会"
+ },
+ "export-bill-no-signature": {
+  "date": "2026-12-28",
+  "who": "特朗普 / 出口管制法案"
+ },
+ "mofcom-trade-barrier-probes-done": {
+  "date": "2026-12-28",
+  "who": "商务部"
+ },
+ "china-legged-robot-export-control": {
+  "date": "2026-12-28",
+  "who": "商务部、海关总署"
+ },
+ "nda-token-supply-policy": {
+  "date": "2026-12-28",
+  "who": "国家数据局"
+ },
+ "skh-hbm4e-8hi-mass-production": {
+  "date": "2026-12-28",
+  "who": "SK海力士 000660"
+ },
+ "samsung-hbm4e-12hi-qual": {
+  "date": "2026-12-28",
+  "who": "三星电子 005930"
+ },
+ "nand-wafer-spot-dec-23": {
+  "date": "2026-12-28",
+  "who": "TrendForce / NAND现货"
+ },
+ "deepseek-harness-040-prerelease": {
+  "date": "2026-12-28",
+  "who": "DeepSeek"
+ },
+ "startlux-mitnc-no-claude": {
+  "date": "2026-12-28",
+  "who": "原点星辉"
+ },
+ "china-payment-firms-ai-cyberattack": {
+  "date": "2026-12-28",
+  "who": "国内第三方支付机构"
+ },
+ "nbs-industrial-profit-jan-nov-2026": {
+  "date": "2026-12-28",
+  "who": "国家统计局"
+ },
+ "bj-mobile-jingxin-mtt-s5000": {
+  "date": "2026-12-28",
+  "who": "北京移动 / 摩尔线程"
+ },
+ "demingli-hongqixin-stake": {
+  "date": "2026-12-28",
+  "who": "德明利 001309"
+ },
+ "shiya-buyback-proposal": {
+  "date": "2026-12-28",
+  "who": "视涯科技"
+ },
+ "pinggao-sgcc-bid-984m": {
+  "date": "2026-12-28",
+  "who": "平高电气 600312 / 长高电气 002452"
+ },
+ "meta-glasses-netherlands-ban": {
+  "date": "2026-12-28",
+  "who": "Meta"
  }
 }
