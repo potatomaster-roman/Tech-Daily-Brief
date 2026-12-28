@@ -334,5 +334,101 @@
  "meta-glasses-netherlands-ban": {
   "date": "2026-12-28",
   "who": "Meta"
+ },
+ "cxmt-1260h-removal": {
+  "date": "2026-12-29",
+  "who": "美国国防部 / 长鑫存储"
+ },
+ "china-ai-law-draft-first-reading": {
+  "date": "2026-12-29",
+  "who": "全国人大常委会"
+ },
+ "export-bill-enactment-jan2": {
+  "date": "2026-12-29",
+  "who": "出口管制法案"
+ },
+ "mfa-bill-response-1228": {
+  "date": "2026-12-29",
+  "who": "外交部 / 中国驻美使馆"
+ },
+ "tariff-plan-2027": {
+  "date": "2026-12-29",
+  "who": "国务院关税税则委员会"
+ },
+ "dram-spot-1228": {
+  "date": "2026-12-29",
+  "who": "TrendForce / DRAM现货"
+ },
+ "korea-memory-selloff-1228": {
+  "date": "2026-12-29",
+  "who": "三星电子 / SK海力士"
+ },
+ "us-memory-stocks-1228": {
+  "date": "2026-12-29",
+  "who": "美光 / 闪迪"
+ },
+ "hk-chip-stocks-1228": {
+  "date": "2026-12-29",
+  "who": "华虹半导体 / 中芯国际 / 兆易创新"
+ },
+ "taiwan-silicon-photonics-team": {
+  "date": "2026-12-29",
+  "who": "台湾经济部 / 硅光子"
+ },
+ "tsmc-copos-2027-capex": {
+  "date": "2026-12-29",
+  "who": "台积电 / 三星 / 英特尔"
+ },
+ "openai-q4-miss-ft": {
+  "date": "2026-12-29",
+  "who": "OpenAI"
+ },
+ "openai-vendors-selloff-1228": {
+  "date": "2026-12-29",
+  "who": "甲骨文 / CoreWeave / Nebius"
+ },
+ "hk-ai-model-selloff-1228": {
+  "date": "2026-12-29",
+  "who": "智谱 / MiniMax / 壁仞 / 天数智芯"
+ },
+ "openrouter-weekly-tokens-1227": {
+  "date": "2026-12-29",
+  "who": "OpenRouter"
+ },
+ "hk-ai-ipo-lockup-jan": {
+  "date": "2026-12-29",
+  "who": "壁仞科技 / 天数智芯 / 智谱 / MiniMax"
+ },
+ "anthropic-short-interest": {
+  "date": "2026-12-29",
+  "who": "Anthropic"
+ },
+ "moore-threads-new-gpus": {
+  "date": "2026-12-29",
+  "who": "摩尔线程（688795）"
+ },
+ "tinci-catl-electrolyte": {
+  "date": "2026-12-29",
+  "who": "天赐材料（002709）"
+ },
+ "times-electric-xiaomi": {
+  "date": "2026-12-29",
+  "who": "时代电气（688187）"
+ },
+ "qinchuan-robot-clarification": {
+  "date": "2026-12-29",
+  "who": "秦川机床（000837）"
+ },
+ "us-strike-cuba": {
+  "date": "2026-12-29",
+  "who": "美国 / 古巴"
+ },
+ "rare-earth-stocks-surge-1228": {
+  "date": "2026-12-29",
+  "who": "美股稀土股"
+ },
+ "china-adr-1228": {
+  "date": "2026-12-29",
+  "who": "中概股"
  }
 }
