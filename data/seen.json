@@ -430,5 +430,117 @@
  "china-adr-1228": {
   "date": "2026-12-29",
   "who": "中概股"
+ },
+ "alphabet-gemini4-breach-8k": {
+  "date": "2026-12-30",
+  "who": "Alphabet / 谷歌"
+ },
+ "house-ai-ceo-hearing-feb9": {
+  "date": "2026-12-30",
+  "who": "众议院能源与商务委员会"
+ },
+ "four-states-ai-safety-declarations": {
+  "date": "2026-12-30",
+  "who": "OpenAI / Anthropic"
+ },
+ "cftc-perps-court-halt": {
+  "date": "2026-12-30",
+  "who": "美国商品期货交易委员会"
+ },
+ "china-fiscal-financial-demand-1229": {
+  "date": "2026-12-30",
+  "who": "国务院 / 新闻联播"
+ },
+ "micron-seventh-decline-1229": {
+  "date": "2026-12-30",
+  "who": "美光 / SK海力士 / 闪迪"
+ },
+ "dram-spot-1229": {
+  "date": "2026-12-30",
+  "who": "TrendForce / DRAM现货"
+ },
+ "google-tpu-parity-reuters": {
+  "date": "2026-12-30",
+  "who": "谷歌 / 英伟达 / Meta"
+ },
+ "korea-memory-rebound-1229": {
+  "date": "2026-12-30",
+  "who": "三星电子 / SK海力士"
+ },
+ "tsmc-price-rumor-response": {
+  "date": "2026-12-30",
+  "who": "台积电"
+ },
+ "taiwan-abf-limit-up-1229": {
+  "date": "2026-12-30",
+  "who": "欣兴 / 景硕 / 南电"
+ },
+ "nikkei-advantest-tel-1229": {
+  "date": "2026-12-30",
+  "who": "日经225 / 爱德万测试 / 东京电子"
+ },
+ "sealsq-2027-investment": {
+  "date": "2026-12-30",
+  "who": "SEALSQ"
+ },
+ "optical-module-price-hike-dsp": {
+  "date": "2026-12-30",
+  "who": "光模块厂商 / Marvell / 博通"
+ },
+ "hk-optical-stocks-1229": {
+  "date": "2026-12-30",
+  "who": "海光芯正 / 中际旭创 / 东山精密"
+ },
+ "chaoying-pcb-ai-phase2": {
+  "date": "2026-12-30",
+  "who": "超颖电子（603175）"
+ },
+ "shenyan-physical-ai-crash": {
+  "date": "2026-12-30",
+  "who": "深演智能 / 中科闻歌"
+ },
+ "ionq-sp400-add": {
+  "date": "2026-12-30",
+  "who": "IonQ"
+ },
+ "kindig-tpu-hbm-x": {
+  "date": "2026-12-30",
+  "who": "I/O Fund / 谷歌 / 英伟达"
+ },
+ "moore-threads-s6000-launch": {
+  "date": "2026-12-30",
+  "who": "摩尔线程（688795）"
+ },
+ "a-share-close-1229": {
+  "date": "2026-12-30",
+  "who": "A股"
+ },
+ "hk-close-1229": {
+  "date": "2026-12-30",
+  "who": "港股"
+ },
+ "yuewannianqing-compute-contract": {
+  "date": "2026-12-30",
+  "who": "粤万年青"
+ },
+ "jingce-semi-fund": {
+  "date": "2026-12-30",
+  "who": "精测电子（300567）"
+ },
+ "a-share-ipo-2026-stats": {
+  "date": "2026-12-30",
+  "who": "A股IPO"
+ },
+ "us-10y-5pct-death-cross": {
+  "date": "2026-12-30",
+  "who": "美债 / 标普500"
+ },
+ "china-adr-1229": {
+  "date": "2026-12-30",
+  "who": "中概股"
+ },
+ "cuba-hormuz-1229": {
+  "date": "2026-12-30",
+  "who": "古巴 / 伊朗"
  }
 }
