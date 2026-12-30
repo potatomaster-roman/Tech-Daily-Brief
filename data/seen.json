@@ -542,5 +542,113 @@
  "cuba-hormuz-1229": {
   "date": "2026-12-30",
   "who": "古巴 / 伊朗"
+ },
+ "fomc-minutes-dec2026": {
+  "date": "2026-12-31",
+  "who": "美联储"
+ },
+ "dxy-107-1230": {
+  "date": "2026-12-31",
+  "who": "美元与原油"
+ },
+ "miit-sme-plan-2027": {
+  "date": "2026-12-31",
+  "who": "工信部等七部门"
+ },
+ "wyoming-cyber-emergency": {
+  "date": "2026-12-31",
+  "who": "怀俄明州"
+ },
+ "korea-china-fab-license-lapse": {
+  "date": "2026-12-31",
+  "who": "三星电子 / SK海力士"
+ },
+ "skhynix-asml-duv-653": {
+  "date": "2026-12-31",
+  "who": "SK海力士"
+ },
+ "dram-spot-1230": {
+  "date": "2026-12-31",
+  "who": "TrendForce"
+ },
+ "micron-eighth-decline-1230": {
+  "date": "2026-12-31",
+  "who": "美光"
+ },
+ "korea-memory-q4-worst": {
+  "date": "2026-12-31",
+  "who": "三星电子 / SK海力士"
+ },
+ "nvidia-1230-tpu-shift": {
+  "date": "2026-12-31",
+  "who": "英伟达"
+ },
+ "taiex-1230-tsmc": {
+  "date": "2026-12-31",
+  "who": "台积电 / 台股"
+ },
+ "kioxia-nikkei-1230": {
+  "date": "2026-12-31",
+  "who": "铠侠 / 日经"
+ },
+ "oracle-broadcom-jalapeno-loan": {
+  "date": "2026-12-31",
+  "who": "甲骨文 / 博通 / OpenAI"
+ },
+ "anthropic-foiled-hack-reuters": {
+  "date": "2026-12-31",
+  "who": "Anthropic"
+ },
+ "spacex-grok-claude-distill": {
+  "date": "2026-12-31",
+  "who": "SpaceX / Anthropic"
+ },
+ "cyber-stocks-rally-1230": {
+  "date": "2026-12-31",
+  "who": "网络安全板块"
+ },
+ "nrg-texas-gas-plant-dc": {
+  "date": "2026-12-31",
+  "who": "NRG Energy"
+ },
+ "robbyant-series-a-6bn": {
+  "date": "2026-12-31",
+  "who": "蚂蚁灵波（Robbyant）"
+ },
+ "a-share-close-1230": {
+  "date": "2026-12-31",
+  "who": "A股"
+ },
+ "hk-close-1230": {
+  "date": "2026-12-31",
+  "who": "港股"
+ },
+ "jinhai-compute-contract-31bn": {
+  "date": "2026-12-31",
+  "who": "金海高科（603311）"
+ },
+ "boe-bjec-increase-holding": {
+  "date": "2026-12-31",
+  "who": "京东方A（000725）"
+ },
+ "hanggang-datacenter-704mw": {
+  "date": "2026-12-31",
+  "who": "杭钢股份（600126）"
+ },
+ "aolaide-tgv-guihua": {
+  "date": "2026-12-31",
+  "who": "奥来德（688378）"
+ },
+ "baotou-rare-earth-increase": {
+  "date": "2026-12-31",
+  "who": "北方稀土（600111）"
+ },
+ "us-close-1230": {
+  "date": "2026-12-31",
+  "who": "美股"
+ },
+ "china-adr-1230": {
+  "date": "2026-12-31",
+  "who": "中概股"
  }
 }
