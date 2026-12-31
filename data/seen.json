@@ -650,5 +650,93 @@
  "china-adr-1230": {
   "date": "2026-12-31",
   "who": "中概股"
+ },
+ "ecma-effective-0101": {
+  "date": "2027-01-01",
+  "who": "美国国会 / 白宫"
+ },
+ "copper-232-refined-15pct": {
+  "date": "2027-01-01",
+  "who": "白宫"
+ },
+ "iran-strike-oil-1231": {
+  "date": "2027-01-01",
+  "who": "原油"
+ },
+ "cn-pmi-dec2026": {
+  "date": "2027-01-01",
+  "who": "国家统计局"
+ },
+ "csrc-xianxing-peifu": {
+  "date": "2027-01-01",
+  "who": "中国证监会"
+ },
+ "guoxin-chengtong-tech-soe": {
+  "date": "2027-01-01",
+  "who": "中国国新 / 中国诚通"
+ },
+ "trendforce-pc-dram-1q27-cut": {
+  "date": "2027-01-01",
+  "who": "TrendForce"
+ },
+ "dram-spot-1231": {
+  "date": "2027-01-01",
+  "who": "TrendForce"
+ },
+ "korea-fab-license-expired-1231": {
+  "date": "2027-01-01",
+  "who": "三星电子 / SK海力士"
+ },
+ "samsung-skh-nand-upgrade-2027": {
+  "date": "2027-01-01",
+  "who": "三星电子 / SK海力士 / 长江存储"
+ },
+ "micron-ninth-decline-1231": {
+  "date": "2027-01-01",
+  "who": "美光"
+ },
+ "nvidia-2026-close": {
+  "date": "2027-01-01",
+  "who": "英伟达"
+ },
+ "guangzhi-inp-coherent-601m": {
+  "date": "2027-01-01",
+  "who": "光智科技（300489）"
+ },
+ "shenglan-backplane-227": {
+  "date": "2027-01-01",
+  "who": "胜蓝股份（300843）"
+ },
+ "yitian-compute-contract-terminate": {
+  "date": "2027-01-01",
+  "who": "亿田智能（300911）"
+ },
+ "eoptolink-buyback-done-820": {
+  "date": "2027-01-01",
+  "who": "新易盛（300502）"
+ },
+ "eve-2026-profit-forecast": {
+  "date": "2027-01-01",
+  "who": "亿纬锂能（300014）"
+ },
+ "a-share-close-1231": {
+  "date": "2027-01-01",
+  "who": "A股"
+ },
+ "hk-close-1231": {
+  "date": "2027-01-01",
+  "who": "港股"
+ },
+ "taiex-close-1231": {
+  "date": "2027-01-01",
+  "who": "台积电 / 台股"
+ },
+ "us-close-1231": {
+  "date": "2027-01-01",
+  "who": "美股"
+ },
+ "fcx-copper-tariff-1231": {
+  "date": "2027-01-01",
+  "who": "Freeport-McMoRan / Southern Copper"
  }
 }
