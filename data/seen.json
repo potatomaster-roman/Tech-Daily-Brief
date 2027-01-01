@@ -738,5 +738,69 @@
  "fcx-copper-tariff-1231": {
   "date": "2027-01-01",
   "who": "Freeport-McMoRan / Southern Copper"
+ },
+ "cvsa-effective-0101": {
+  "date": "2027-01-02",
+  "who": "美国国会 / 白宫"
+ },
+ "mofcom-cvsa-countermeasure": {
+  "date": "2027-01-02",
+  "who": "商务部 / 中国汽车工业协会"
+ },
+ "rare-earth-pause-expiry-0110": {
+  "date": "2027-01-02",
+  "who": "商务部 / 海关总署"
+ },
+ "wh-ai-accord-auditors-1231": {
+  "date": "2027-01-02",
+  "who": "OpenAI、Anthropic、谷歌、Meta、SpaceX、英伟达、亚马逊、微软"
+ },
+ "ny-raise-act-effective": {
+  "date": "2027-01-02",
+  "who": "纽约州"
+ },
+ "ti-nxp-price-hike-0101": {
+  "date": "2027-01-02",
+  "who": "德州仪器 / 恩智浦"
+ },
+ "korea-exports-dec2026": {
+  "date": "2027-01-02",
+  "who": "韩国产业通商资源部"
+ },
+ "korea-dram-unitprice-1220": {
+  "date": "2027-01-02",
+  "who": "韩国贸易统计振兴院"
+ },
+ "korea-computer-ssd-exports": {
+  "date": "2027-01-02",
+  "who": "韩国产业通商资源部"
+ },
+ "trendforce-smic-asml-servicing": {
+  "date": "2027-01-02",
+  "who": "TrendForce / 中芯国际"
+ },
+ "korea-foreign-net-sell-2026": {
+  "date": "2027-01-02",
+  "who": "韩国股市"
+ },
+ "byd-2026-sales-4606k": {
+  "date": "2027-01-02",
+  "who": "比亚迪"
+ },
+ "china-ev-dec2026-deliveries": {
+  "date": "2027-01-02",
+  "who": "零跑 / 小鹏 / 理想 / 蔚来 / 鸿蒙智行"
+ },
+ "sanan-controlling-pre-reorg": {
+  "date": "2027-01-02",
+  "who": "三安光电"
+ },
+ "goertek-glass-substrate-foshan": {
+  "date": "2027-01-02",
+  "who": "歌尔股份"
+ },
+ "bse-market-value-subscription": {
+  "date": "2027-01-02",
+  "who": "北交所"
  }
 }
